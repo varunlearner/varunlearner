@@ -102,7 +102,6 @@ Explainable, production-simulated Security Operations Center (SOC) alerting syst
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=varunlearner&show_icons=true&theme=default&hide_title=false)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=varunlearner&layout=compact)
+**Open to AI/ML Engineer roles — feel free to reach out**
 
 </div>
