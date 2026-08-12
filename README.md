@@ -16,10 +16,10 @@
 
 AI/ML Engineering student (B.Tech CSE, AI/ML Specialization) with hands-on experience building and shipping production-oriented ML systems spanning computer vision, econometric forecasting, and full-stack deployment. Strong foundations in data structures, algorithms, and applied statistical modeling. Currently seeking an **AI & ML Engineer** role.
 
-- 🎓 B.Tech, Computer Science Engineering — AI/ML Specialization, **Bennett University**, Greater Noida (Aug 2024 – May 2028)
-- 🧠 Focus areas: Machine Learning, Deep Learning, Computer Vision, Explainable AI
-- 🌱 Currently strengthening: Data Structures & Algorithms, System Design for ML
-- 📫 Best way to reach me: **vsvarunsingh09@gmail.com**
+-  B.Tech, Computer Science Engineering — AI/ML Specialization, **Bennett University**, Greater Noida (Aug 2024 – May 2028)
+-  Focus areas: Machine Learning, Deep Learning, Computer Vision, Explainable AI
+-  Currently strengthening: Data Structures & Algorithms, System Design for ML
+-  Best way to reach me: **vsvarunsingh09@gmail.com**
 
 ---
 
