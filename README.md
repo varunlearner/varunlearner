@@ -54,51 +54,7 @@ AI/ML Engineering student (B.Tech CSE, AI/ML Specialization) with hands-on exper
 
 ---
 
-## Featured Projects
 
-### 🦯 [WalkAble — AI-Powered Indoor Navigation for the Visually Impaired](https://github.com/varunlearner)
-`TypeScript` `React Native` `TFLite` `Scikit-learn`
-
-Real-time obstacle detection and indoor wayfinding system for visually impaired users, presented at Hackaccino.
-- Integrated a COCO-SSD TFLite model at a 40% confidence threshold, bridging inference to React Native state for sub-second latency
-- Engineered a WiFi-fingerprinting pipeline with a KNN classifier (scikit-learn) for precise indoor localization
-- Built a throttled Text-to-Speech guidance system (expo-speech) to reduce user disorientation without audio overload
-
-### 📈 [Stock Volatility Prediction Dashboard](https://github.com/varunlearner)
-`Python` `Streamlit` `XGBoost` `Random Forest` `GARCH`
-
-Market forecasting dashboard combining machine learning with econometric modeling.
-- Trained Random Forest and XGBoost models on historical price data enriched with GARCH econometric indicators, improving S&P 500 and Tesla volatility forecasts over baseline statistical methods
-- Deployed an interactive Streamlit dashboard for real-time visualization of volatility trends and forecast confidence bands
-- Built a repeatable Pandas/NumPy pipeline to streamline feature engineering
-
-### 🏠 [Riyal Estate — Digital Presence Platform for Offline Real Estate Businesses](https://github.com/varunlearner)
-`React` `TypeScript` `FastAPI` `Supabase`
-
-Full-stack listing platform giving offline real estate businesses their first online presence.
-- Architected a React/TypeScript front end with a FastAPI back end and Supabase database to grow qualified lead volume
-- Designed a normalized, indexed Supabase schema and optimized rendering to improve average page load time
-- Built a self-serve listing-management workflow so non-technical owners could publish inventory without developer support
-
-### 🛡️ [ML-IDS — Machine Learning Intrusion Detection System](https://github.com/varunlearner)
-`Python` `XGBoost` `SHAP` `FastAPI` `Streamlit`
-
-Explainable, production-simulated Security Operations Center (SOC) alerting system.
-- Engineered an optimized XGBoost classifier on the NSL-KDD dataset, detecting network intrusions with **97% precision**
-- Integrated SHAP for explainable, auditable threat classification
-- Architected a decoupled microservices system (FastAPI backend + Streamlit UI) with real-time alerts pushed to a Discord webhook
-- Built a Pandas/Scikit-learn preprocessing pipeline for real-time traffic classification at scale
-
----
-
-## Certifications
-
-- AWS (Amazon Web Services)
-- Operating Systems — Coursera
-- Computer Networks — Coursera
-- Design Thinking & Innovation (DTI) — Coursera
-
----
 
 <div align="center">
 
