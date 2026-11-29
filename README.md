@@ -1,10 +1,10 @@
 ![Varun Singh — Batman types as a tiny caped runner races across Gotham beneath the Bat-Signal](https://raw.githubusercontent.com/varunlearner/varunlearner/b5ba2afcea3f01d6bf9f244f0cfee881c78f4966/assets/varun-singh.gif)
 
-I build machine learning systems and the software that puts them to work. My projects range from training a small language model on an Intel Arc GPU to running obstacle detection on a phone.
+**Gotham, we have a side quest.** I taught a tiny language model to tell stories. Now the bat in my banner wants a bedtime story about himself.
 
 ## Projects
 
-- **[TinyGPT](https://github.com/varunlearner/tinygpt)** · I trained a 27.8M-parameter language model from scratch on 552M TinyStories tokens using PyTorch and a custom byte-level tokenizer. At a context length of 480 tokens, KV caching raised generation speed from 52 to 92 tokens per second on my Intel Arc GPU.
+- **[TinyGPT](https://github.com/varunlearner/tinygpt)** · I trained a 27.8M-parameter language model from scratch on 552M TinyStories tokens using PyTorch and a custom byte-level tokenizer. At a context length of 480 tokens, KV caching raised generation speed from 52 to 92 tokens per second.
 - **[WalkAble](https://github.com/pratyushwinorlearn/BlindNav)** · For Hackaccino, I worked on a React Native indoor navigation app for people with visual impairments. It combines on-device obstacle detection with Wi-Fi fingerprinting to estimate location. Spoken prompts are spaced at least four seconds apart so users have time to act.
 - **[Stock Volatility Prediction Dashboard](https://github.com/varunlearner/Stock-Volatility-Market-Prediction)** · I combined GARCH indicators with Random Forest and XGBoost to forecast volatility for the S&P 500 and Tesla. The Streamlit dashboard shows historical trends and forecast confidence bands.
 - **[Riyal Estate](https://github.com/varunlearner/Riyal-Estate)** · I built a property listing platform so business owners could publish and update their own inventory. It uses React and TypeScript for the interface, FastAPI for the backend, and indexed Supabase queries for property search.
