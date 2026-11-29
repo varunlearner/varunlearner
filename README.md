@@ -1,4 +1,4 @@
-![Varun Singh — Batman types on a Gotham rooftop beneath the moving Bat-Signal](assets/varun-singh.gif)
+![Varun Singh — Batman types as a tiny caped runner races across Gotham beneath the Bat-Signal](assets/varun-singh.gif)
 
 I study AI and machine learning at Bennett University. I build language models, work on computer vision and forecasting, and measure how my models run on real hardware.
 
