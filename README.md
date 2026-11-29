@@ -1,6 +1,6 @@
-![Varun Singh · Machine learning · Language models, vision and forecasting](assets/varun-singh.gif)
+![Varun Singh — Batman types on a Gotham rooftop beneath the moving Bat-Signal](assets/varun-singh.gif)
 
-I'm Varun, a computer science student specializing in AI and machine learning at Bennett University. I like working on both sides of a model — how it learns and how it behaves when someone runs it. My work spans language models, computer vision, and financial forecasting.
+I study AI and machine learning at Bennett University. I build language models, work on computer vision and forecasting, and measure how my models run on real hardware.
 
 ## Selected projects
 
