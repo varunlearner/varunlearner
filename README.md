@@ -1,6 +1,6 @@
 ![Varun Singh — Batman types as a tiny caped runner races across Gotham beneath the Bat-Signal](https://raw.githubusercontent.com/varunlearner/varunlearner/b5ba2afcea3f01d6bf9f244f0cfee881c78f4966/assets/varun-singh.gif)
 
-**Gotham, we have a side quest.** I taught a tiny language model to tell stories. Now the bat in my banner wants a bedtime story about himself.
+I study computer science at Bennett University, specializing in artificial intelligence and machine learning. My projects include training a language model from scratch and building an indoor navigation app for people with visual impairments.
 
 ## Projects
 
