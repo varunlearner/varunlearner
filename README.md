@@ -1,19 +1,31 @@
 ![Varun Singh — Batman types as a tiny caped runner races across Gotham beneath the Bat-Signal](https://raw.githubusercontent.com/varunlearner/varunlearner/b5ba2afcea3f01d6bf9f244f0cfee881c78f4966/assets/varun-singh.gif)
 
-I study AI and machine learning at Bennett University. I build language models, work on computer vision and forecasting, and measure how my models run on real hardware.
+I build machine learning systems and the software that puts them to work. My projects range from training a small language model on an Intel Arc GPU to running obstacle detection on a phone.
 
-## Selected projects
+## Projects
 
-- **[tinygpt](https://github.com/varunlearner/tinygpt)** — I trained a 27.8M-parameter GPT on TinyStories, starting with a custom tokenizer. The repo includes KV-cache inference, speculative decoding, and benchmarks on an Intel Arc GPU.
-- **[Settlement Reconciliation Agent](https://github.com/varunlearner/settlement-reconciliation-agent)** — My Razorpay Buildathon project tackles a finance operations problem — reconciling payment gateway settlements.
-- **[Stock Volatility & Market Prediction](https://github.com/varunlearner/Stock-Volatility-Market-Prediction)** — An applied machine learning project exploring volatility and market forecasting.
+- **[TinyGPT](https://github.com/varunlearner/tinygpt)** · I trained a 27.8M-parameter language model from scratch on 552M TinyStories tokens using PyTorch and a custom byte-level tokenizer. At a context length of 480 tokens, KV caching raised generation speed from 52 to 92 tokens per second on my Intel Arc GPU.
+- **[WalkAble](https://github.com/pratyushwinorlearn/BlindNav)** · For Hackaccino, I worked on a React Native indoor navigation app for people with visual impairments. It combines on-device obstacle detection with Wi-Fi fingerprinting to estimate location. Spoken prompts are spaced at least four seconds apart so users have time to act.
+- **[Stock Volatility Prediction Dashboard](https://github.com/varunlearner/Stock-Volatility-Market-Prediction)** · I combined GARCH indicators with Random Forest and XGBoost to forecast volatility for the S&P 500 and Tesla. The Streamlit dashboard shows historical trends and forecast confidence bands.
+- **[Riyal Estate](https://github.com/varunlearner/Riyal-Estate)** · I built a property listing platform so business owners could publish and update their own inventory. It uses React and TypeScript for the interface, FastAPI for the backend, and indexed Supabase queries for property search.
+- **[ML-IDS](https://github.com/varunlearner/ML-Intrusion-Detection-System)** · My XGBoost classifier achieved 97% precision on held-out NSL-KDD network traffic. A Streamlit interface shows which features influenced each alert using SHAP, and a FastAPI service delivers predictions.
 
-## Tools I use
+## Toolkit
 
-**Modeling** · Python, PyTorch, TensorFlow, scikit-learn, OpenCV
+**Languages** · Python, C++, SQL, TypeScript
 
-**Data and deployment** · SQL, pandas, NumPy, FastAPI, Streamlit, Supabase, AWS
+**Models and methods** · PyTorch, TensorFlow, scikit-learn, OpenCV, NLTK, XGBoost, GARCH
 
-**Currently practicing** · ML system design and [data structures and algorithms](https://github.com/varunlearner/neetcode-submissions)
+**Data and visualization** · NumPy, pandas, Matplotlib, Seaborn, Jupyter, Google Colab
 
-I'm open to AI/ML engineering roles. [Connect on LinkedIn](https://linkedin.com/in/varun-singh-67bb46322).
+**Apps and infrastructure** · React, React Native, FastAPI, Streamlit, Supabase, AWS, Git
+
+## Education and certifications
+
+**Bennett University** · B.Tech in Computer Science Engineering, AI/ML specialization · Expected May 2028
+
+Coursework includes machine learning, deep learning, data structures and algorithms, operating systems, computer networks, and database management systems.
+
+**Certifications** · AWS · Operating Systems, Computer Networks, and Design Thinking & Innovation through Coursera.
+
+I'm open to AI/ML engineering roles. [Connect on LinkedIn](https://www.linkedin.com/in/varun-singh-67bb46322).
